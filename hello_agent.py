@@ -1,4 +1,6 @@
-"""Greeting helpers for agent responses."""
+"""
+Greeting helpers for agent responses.
+"""
 
 from typing import Optional
 
