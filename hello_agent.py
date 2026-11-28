@@ -2,25 +2,17 @@
 Return a greeting message based on the input name.
 
 Args:
-    name (str | None): The name to greet. If None, non-str, or whitespace-only,
+    name (Optional[str]): The name to greet. If None, non-str, or whitespace-only,
         returns 'Hello, there'.
 
 Returns:
     str: A greeting message.
 """
 
-def greet(name: str | None) -> str:
+def greet(name: Optional[str]) -> str:
     """Return a greeting for `name`, falling back to `'Hello, there'`."""
-    if not isinstance(name, str):
+    if name is None or not isinstance(name, str) or not name.strip():
         return "Hello, there"
-    cleaned = name.strip()
-    if not cleaned:
-        return "Hello, there"
-    return f"Hello, {cleaned}"
+    return f"Hello, {name.strip()}"
 
-
-def test_greet() -> None:
-    assert greet(None) == "Hello, there"
-    assert greet("Alice") == "Hello, Alice"
-    assert greet("  ") == "Hello, there"
-    assert greet(123) == "Hello, there"
+# Move this function to test_hello_agent.py for proper test organization
