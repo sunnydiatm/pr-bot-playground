@@ -9,6 +9,11 @@ Returns:
 def greet(name: str | None) -> str:
     if not isinstance(name, str):
         cleaned = ""
-    else:
+        cleaned = name.strip() if name is not None else "" 
         cleaned = name.strip()
+def test_greet():
+    assert greet(None) == 'Hello, there'
+    assert greet('Alice') == 'Hello, Alice'
+    assert greet('  ') == 'Hello, there'
+    assert greet(123) == 'Hello, there'
     return f'Hello, {cleaned.strip() or "there"}'

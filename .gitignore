@@ -1,4 +1,4 @@
-# Ignore IDE and OS-specific files
+DS_Store
 .DS_Store
 __pycache__/
 .idea/
