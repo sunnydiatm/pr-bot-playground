@@ -10,18 +10,17 @@ def greet(name: Optional[str]) -> str:
     return f"Hello, {name.strip()}"
 
 # Tests for greet function
-if __name__ == "__main__":
-    def test_greet_none():
-        assert greet(None) == 'Hello, there'
+def test_greet_none():
+    assert greet(None) == 'Hello, there'
 
-    def test_greet_non_str():
-        assert greet(123) == 'Hello, there'
+def test_greet_non_str():
+    assert greet(123) == 'Hello, there'
 
-    def test_greet_whitespace():
-        assert greet('   ') == 'Hello, there'
+def test_greet_whitespace():
+    assert greet('   ') == 'Hello, there'
 
-    def test_greet_normal_name():
-        assert greet('Alice') == 'Hello, Alice'
+def test_greet_normal_name():
+    assert greet('Alice') == 'Hello, Alice'
 
-    def test_greet_name_with_whitespace():
-        assert greet('  Bob  ') == 'Hello, Bob'
+def test_greet_name_with_whitespace():
+    assert greet('  Bob  ') == 'Hello, Bob'
