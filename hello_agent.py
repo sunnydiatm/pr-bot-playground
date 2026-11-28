@@ -10,3 +10,19 @@ def greet(name: Optional[str]) -> str:
     if name is None or not isinstance(name, str) or not name.strip():
         return "Hello, there"
     return f"Hello, {name.strip()}"
+
+# Tests for greet function
+def test_greet_none():
+    assert greet(None) == 'Hello, there'
+
+def test_greet_non_str():
+    assert greet(123) == 'Hello, there'
+
+def test_greet_whitespace():
+    assert greet('   ') == 'Hello, there'
+
+def test_greet_normal_name():
+    assert greet('Alice') == 'Hello, Alice'
+
+def test_greet_name_with_whitespace():
+    assert greet('  Bob  ') == 'Hello, Bob'
