@@ -1,5 +1,0 @@
-def greet(name: str) -> str:
-    if name is None or name.strip() == '':
-        return 'Hello, there'
-    cleaned = name.strip()
-    return f'Hello, {cleaned}'
