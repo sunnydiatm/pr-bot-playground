@@ -1,3 +1,5 @@
+from typing import Optional
+
 """
 Return a greeting message based on the input name.
 
@@ -14,5 +16,3 @@ def greet(name: Optional[str]) -> str:
     if name is None or not isinstance(name, str) or not name.strip():
         return "Hello, there"
     return f"Hello, {name.strip()}"
-
-# Move this function to test_hello_agent.py for proper test organization
