@@ -1,4 +1,5 @@
-"""Return a greeting message based on the input name.
+"""
+Return a greeting message based on the input name.
 
 Args:
     name (str | None): The name to greet. If None, non-str, or whitespace-only,
@@ -7,7 +8,6 @@ Args:
 Returns:
     str: A greeting message.
 """
-
 
 def greet(name: str | None) -> str:
     """Return a greeting for `name`, falling back to `'Hello, there'`."""
