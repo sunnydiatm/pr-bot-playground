@@ -1,11 +1,10 @@
 # Greeting helpers for agent responses.
 
-from typing import Optional
+from typing import object
 
 
-def greet(name: Optional[str]) -> str:
+def greet(name: object) -> str:
     """Return a greeting for name, falling back to 'Hello, there'."""
-    if name is None or not isinstance(name, str) or not name.strip():
+    if name is None or not isinstance(name, (str, int)) or not name.strip():
         return "Hello, there"
     return f"Hello, {name.strip()}"
-
