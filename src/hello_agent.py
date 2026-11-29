@@ -1,6 +1,6 @@
 import typing
 
-def greet(name: typing.Any) -> str:
+def greet(name: str) -> str:
     """
     Return a greeting for a non-empty string, or a default greeting otherwise.
     If `name` is not a string or is an empty string after stripping whitespace, returns 'Hello, there'.
