@@ -1,7 +1,5 @@
 # Greeting helpers for agent responses.
 
-from typing import str
-
 def greet(name: str) -> str:
     """Return a greeting for name, falling back to 'Hello, there'.
 
