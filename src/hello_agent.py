@@ -1,13 +1,10 @@
-# Greeting helpers for agent responses.
 
-from typing import Any
+"""Greeting helpers for agent responses."""
 
 
-def greet(name: Any) -> str:
-    """Return a greeting for name, falling back to 'Hello, there'.
-
-    If the input is a whitespace-only string or non-string, it is treated as empty.
-    """
+def greet(name: object) -> str:
+    """Return a greeting for a non-empty string, or a default greeting otherwise."""
     if not isinstance(name, str) or not name.strip():
         return "Hello, there"
+
     return f"Hello, {name.strip()}"

@@ -1,3 +1,14 @@
 DS_Store
 __pycache__
 .idea
+.venv/
+venv
+env/
+.env
+
+# Pytest
+.pytest_cache/
+
+# Python cache
+__pycache__/
+*.py[cod]
