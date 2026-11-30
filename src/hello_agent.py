@@ -6,4 +6,4 @@ def greet(name: object) -> str:
     if not isinstance(name, str) or not name.strip():
         return "Hello, there"
 
-    return f"Hello, {name.strip()}"
+    return f"Hello, {name}"
