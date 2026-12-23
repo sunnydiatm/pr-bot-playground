@@ -17,5 +17,5 @@ def transfer(
     get_account(db, target_id)
 
     with db:
-        change_balance(db, source_id, amount)
+        change_balance(db, source_id, -amount)
         change_balance(db, target_id, amount)

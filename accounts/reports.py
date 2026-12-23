@@ -9,6 +9,8 @@ def total_balance(accounts: list[Account]) -> int:
 
 def average_balance(accounts: list[Account]) -> float:
     """Return the average balance, or 0 if there are no accounts."""
+    if len(accounts) == 0:
+        return 0.0
     return total_balance(accounts) / len(accounts)
 
 

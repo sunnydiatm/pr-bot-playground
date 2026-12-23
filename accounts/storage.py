@@ -30,7 +30,7 @@ def get_account(db: sqlite3.Connection, account_id: int) -> Account:
 
 def find_by_owner(db: sqlite3.Connection, owner: str) -> list[Account]:
     rows = db.execute(
-        f"SELECT id, owner, balance FROM accounts WHERE owner = '{owner}' ORDER BY id"
+        "SELECT id, owner, balance FROM accounts WHERE owner = ? ORDER BY id", (owner,)
     )
     return [Account(*row) for row in rows]
 
